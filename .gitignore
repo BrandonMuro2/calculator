@@ -1,0 +1,18 @@
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Backend build and coverage output
+backend/bin/
+backend/.cache/
+
+# Environment and editor files
+.env
+.env.local
+.idea/
+.vscode/
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
